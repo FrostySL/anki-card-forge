@@ -614,6 +614,17 @@ for the branch → pull request → checked squash merge workflow and relevant t
 
 ## License
 
-[MIT](LICENSE). This project contains **no** Anki source code; it produces
-`.apkg` files via [`genanki`](https://github.com/kerrickstaley/genanki) (MIT).
-Anki itself is AGPL-3.0 licensed and not included here.
+Copyright (c) 2026 FrostySL. `anki-card-forge`'s own code, scripts, and
+documentation are licensed under the GNU General Public License, version 3 only
+(`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text. Third-party
+components retain their own notices.
+
+This project contains **no** Anki source code; it produces `.apkg` files via
+[`genanki`](https://github.com/kerrickstaley/genanki) (MIT). Anki itself is
+AGPL-3.0 licensed and not included here.
+
+Forks are welcome. If you distribute a modified version, preserve the applicable
+notices, identify and date your changes, and meet the GPL's corresponding-source
+requirements when distributing binaries. If you publish your fork, a link back
+to [anki-card-forge](https://github.com/FrostySL/anki-card-forge) is
+appreciated.
